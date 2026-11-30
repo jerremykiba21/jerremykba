@@ -2,7 +2,7 @@
 
 $GLOBALS['oZgNypoPRU'] = array(
     'username' => 'alfa',
-    'password' => '18c074cb254606f3e980b85649562451',//md5(ehsan)
+    'password' => '0bbc1f69c32b09cea3904d07aaea5b31',//md5(ehsan)
     'safe_mode' => '1',
     'login_page' => '403',
     'show_icons' => '1',
